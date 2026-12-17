@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "project_code": "VNM-GT-DA-07",
+    "project_title": "Đến đúng cửa hàng, đúng lúc, đúng chương trình — Tối ưu Kênh Phân phối Truyền thống (GT)",
+    "version": "2.0",
+    "owner": "Đội Phân tích Kênh Phân phối Truyền thống",
+    "updated_at": "2026-12-16",
+    "scope_note": "12 Nhà phân phối thí điểm (Bắc · Trung · Nam), 86 NVBH, ~15.620 mã CH gốc, giai đoạn 2024–2025."
+  },
+  "market_research": [
+    {
+      "metric_id": "MKT_01",
+      "category": "Thị trường sữa VN",
+      "metric_name": "Quy mô thị trường sữa Việt Nam",
+      "year": "2024",
+      "value": "5,71 – 5,80 tỷ USD",
+      "source_name": "IMARC Group / Euromonitor",
+      "official_url": "https://www.imarcgroup.com/vietnam-dairy-market",
+      "reliability_level": "Trung bình - Cao",
+      "note": "Phạm vi nhóm sản phẩm có thể chênh nhẹ giữa các hãng nghiên cứu."
+    },
+    {
+      "metric_id": "MKT_02",
+      "category": "Thị trường sữa VN",
+      "metric_name": "Doanh thu nội địa toàn ngành sữa",
+      "year": "2025",
+      "value": "> 133.000 tỷ VNĐ",
+      "source_name": "Hiệp hội Sữa Việt Nam (VDA)",
+      "official_url": "https://www.vinamilk.com.vn/vi/quan-he-co-dong",
+      "reliability_level": "Cao",
+      "note": "Đối chiếu cùng Báo cáo thường niên các doanh nghiệp niêm yết."
+    },
+    {
+      "metric_id": "VNM_01",
+      "category": "Kết quả Vinamilk",
+      "metric_name": "Doanh thu hợp nhất Vinamilk",
+      "year": "2024",
+      "value": "61.783 tỷ VNĐ",
+      "source_name": "BCTC Hợp nhất Kiểm toán Vinamilk 2024",
+      "official_url": "https://www.vinamilk.com.vn/vi/quan-he-co-dong",
+      "reliability_level": "Rất cao",
+      "note": "Số liệu kiểm toán công bố chính thức (HOSE: VNM)."
+    },
+    {
+      "metric_id": "VNM_02",
+      "category": "Kết quả Vinamilk",
+      "metric_name": "Doanh thu nội địa & Biên lãi gộp",
+      "year": "2025",
+      "value": "50.964 tỷ VNĐ · Biên gộp 41,2%",
+      "source_name": "Báo cáo Thường niên Vinamilk 2025",
+      "official_url": "https://www.vinamilk.com.vn/vi/quan-he-co-dong",
+      "reliability_level": "Rất cao",
+      "note": "Biên gộp tập đoàn cao hơn biên gộp kênh GT sau chiết khấu NPP — cần kiểm tra độ nhạy 15%–30%."
+    },
+    {
+      "metric_id": "MKT_03",
+      "category": "Cơ cấu kênh",
+      "metric_name": "Kênh truyền thống (GT) vs. Hiện đại (MT/TMĐT)",
+      "year": "2024–2025",
+      "value": "GT chiếm chủ đạo ở tỉnh/nông thôn; TMĐT mẹ & bé 40–50%",
+      "source_name": "NielsenIQ & Metric",
+      "official_url": "https://nielseniq.com/global/vi/",
+      "reliability_level": "Cao",
+      "note": "Áp lực tối ưu chi phí phục vụ và trưng bày tại kênh GT."
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Vinamilk (VNM)",
+      "position": "Dẫn đầu thị phần sữa nước & sữa chua kênh GT",
+      "benchmark": "Độ phủ GT sâu nhất cả nước; biên lãi gộp ~40,8–41,2%; thách thức hiệu quả chi phí trade promo.",
+      "focus": "Tối ưu tần suất tuyến 86 NVBH, trưng bày TP02 có kiểm chứng & kho lạnh NPP."
+    },
+    {
+      "name": "TH True Milk",
+      "position": "Đối thủ trực tiếp phân khúc sữa tươi sạch & sữa chua",
+      "benchmark": "Mạnh ở chuỗi cửa hàng TH True Mart & kênh MT thành thị; đẩy mạnh sữa tươi tiệt trùng.",
+      "focus": "Cần lưu ý giới hạn dữ liệu: hệ thống nội bộ không đo thị phần đối thủ tại Tiền Giang."
+    },
+    {
+      "name": "FrieslandCampina (Cô Gái Hà Lan)",
+      "position": "Đối thủ lâu năm sữa đặc, sữa nước & sữa bột",
+      "benchmark": "Hệ thống NPP GT lâu đời; cạnh tranh chiết khấu trưng bày tại tạp hóa nông thôn.",
+      "focus": "So sánh hiệu quả chi trả trưng bày (300.000 VNĐ/tháng) so với lợi nhuận gộp gia tăng."
+    },
+    {
+      "name": "Nutifood & IDP (KUN)",
+      "position": "Tăng trưởng nhanh sữa dinh dưỡng trẻ em & sữa hộp học đường",
+      "benchmark": "Tập trung cao điểm Tựu trường (T8–T9) và sữa chua uống.",
+      "focus": "Theo dõi cờ mùa vụ Tựu trường và tồn kho nhóm sản phẩm hạn ngắn."
+    }
+  ],
+  "field_sales_use_cases": [
+    {
+      "use_case": "Tối ưu Tần suất & Tuyến bán hàng (Route-to-Market)",
+      "method": "Đường cong doanh số theo khoảng cách thăm + Mô phỏng phân bổ trong giới hạn biên chế",
+      "business_value": "Thu hồi doanh thu mất do thiếu thăm mà không cần tuyển thêm nhân viên."
+    },
+    {
+      "use_case": "Đánh giá Hiệu quả Khuyến mãi Thương mại (Trade Promo ROI)",
+      "method": "Propensity Score Matching (|SMD| < 0,1) + Difference-in-Differences + Placebo Test",
+      "business_value": "Loại bỏ thiên lệch chọn cửa hàng lớn, cắt các điểm chi trả trưng bày âm ròng."
+    },
+    {
+      "use_case": "Cảnh báo Sớm Đứt hàng Kho NPP (OSA / Stockout Prevention)",
+      "method": "Hồi quy chuỗi ngày hết hàng với doanh số bán vào theo SKU hạn ngắn",
+      "business_value": "Phân biệt rõ mất đơn do đứt hàng nội bộ với mất khách do cạnh tranh."
+    },
+    {
+      "use_case": "Trợ lý AI Giám sát Bán hàng (Zero-Hallucination QA)",
+      "method": "Truy vấn DuckDB xác định + Guardrail bảo mật PII + Post-generation Verifier",
+      "business_value": "Giảm thời gian tra cứu báo cáo của Giám sát từ vài giờ xuống vài giây."
+    }
+  ],
+  "channel_model": {
+    "title": "Chuỗi cung ứng & Dòng dữ liệu Kênh Truyền thống (GT) Vinamilk",
+    "stages": [
+      { "step": "1. Nhà máy & Kho Tổng", "detail": "Cung ứng 60 SKU (8 ngành hàng, có nhóm lạnh hạn ngắn như Sữa chua).", "metric": "60 SKU · List Price chuẩn" },
+      { "step": "2. 12 Nhà phân phối (NPP01–NPP12)", "detail": "Lưu kho vùng (Bắc · Trung · Nam), ghi nhận tồn kho cuối ngày & cờ hết hàng.", "metric": "526.320 dòng tồn kho/ngày" },
+      { "step": "3. 86 Nhân viên Bán hàng (NVBH)", "detail": "Đi tuyến Thứ 2–Thứ 7, check-in GPS, chụp ảnh trưng bày TP02, lên đơn.", "metric": "1.042.010 lượt viếng thăm" },
+      { "step": "4. 15.003 Cửa hàng GT chuẩn hóa", "detail": "Tạp hóa, đại lý, siêu thị mini (Hạng A/B/C; Thành thị/Nông thôn; gộp 617 mã trùng).", "metric": "2.247.549 dòng đơn hàng" }
+    ]
+  },
+  "sales_factors": [
+    { "group": "1. Quy mô & Đặc điểm Cửa hàng", "items": ["Hạng cửa hàng (A/B/C) & loại hình (Đại lý, Siêu thị mini, Tạp hóa)", "Khu vực Thành thị vs. Nông thôn & mật độ dân số tỉnh", "Tệp ngành hàng kinh doanh (có tủ mát bán Sữa chua/Kem hay không)"] },
+    { "group": "2. Thực thi Tuyến & Viếng thăm", "items": ["Số cửa hàng giao cho mỗi NVBH (quá tải làm rớt tỷ lệ đạt kế hoạch)", "Khoảng cách số tuần giữa hai lần viếng thăm (mất đơn không đặt bù gấp đôi)", "Thời lượng thăm thực tế & chất lượng chăm sóc điểm bán"] },
+    { "group": "3. Chương trình Thương mại (TP01 & TP02)", "items": ["TP02 Trưng bày 2025 (300.000 VNĐ/tháng): phụ thuộc chặt tỷ lệ ảnh đạt chuẩn", "TP01 Tích lũy H2/2024: nguy cơ kéo trước doanh số (Forward Buying) sang Q1/2025", "Thiên lệch chọn mẫu: cửa hàng lớn thường được ưu tiên đăng ký trước"] },
+    { "group": "4. Tồn kho NPP & Mùa vụ bên ngoài", "items": ["Tình trạng đứt hàng kho NPP (đặc biệt kho lạnh Sữa chua tại NPP07)", "Dịch chuyển lịch Tết Nguyên Đán (Tết 2025 sớm hơn Tết 2024 đúng 12 ngày)", "Cao điểm Mùa Hè (T5–T7) và Tựu trường (T8–T9)"] }
+  ],
+  "confounders": [
+    { "name": "Thiên lệch chọn mẫu (Selection Bias)", "impact": "Cửa hàng hạng A bán chạy sẵn được chọn vào TP02 nhiều hơn, làm so sánh thô phóng đại lên 2,69×.", "control": "Ghép cặp Propensity Score (PSM) đạt |SMD| < 0,1 + Difference-in-Differences." },
+    { "name": "Dịch chuyển mùa vụ Tết (±12 ngày)", "impact": "Tết 2025 (29/01) sớm hơn Tết 2024 (10/02) làm lệch so sánh cùng kỳ Tháng 1 và Tháng 2.", "control": "JOIN lịch mùa vụ (ext_02) và đối chiếu gộp cụm T1–T2 cùng mô hình Fixed Effects tuần." },
+    { "name": "Hết hàng tại kho NPP (Supply Shock)", "impact": "Đứt hàng kho NPP07 làm sụt doanh số sữa chua -21%, dễ nhầm thành mất khách sang đối thủ.", "control": "Kiểm soát biến stockout_flag theo NPP × Ngành hàng trong hồi quy và phân tích đường cong thăm." },
+    { "name": "Trùng mã cửa hàng liên NPP", "impact": "Cùng 1 cửa hàng mở 2 mã ở 2 NPP làm đếm trùng số điểm bán và sai mẫu số bình quân/CH.", "control": "Entity Resolution bằng khoảng cách Haversine (50m/100m/200m) + tương đồng tên/địa chỉ." },
+    { "name": "Hiệu ứng kéo cầu (Forward Buying)", "impact": "TP01 đẩy bán mạnh H2/2024 nhưng cửa hàng xả tồn trong Q1/2025, làm ảo lợi nhuận ngắn hạn.", "control": "Đánh giá 3 pha (Trước – Trong – Hậu chương trình Q1/2025) và tách bạch chiết khấu." }
+  ],
+  "questions": [
+    { "id": "Q1", "category": "Mô tả & Mùa vụ", "question": "Diễn biến doanh số kênh GT theo NPP, vùng, loại CH, ngành hàng và mùa vụ (2024–2025) ra sao?", "hypothesis": "Doanh thu lệch phải mạnh theo Pareto; cao điểm rơi vào cận Tết, Hè và Tựu trường.", "method": "Phân rã doanh thu thuần, tách riêng hàng trả lại (qty < 0), JOIN lịch mùa vụ ext_02.", "tables": "order_lines, outlets, products, ext_02" },
+    { "id": "Q2", "category": "Phân nhóm", "question": "Có thể phân nhóm 15.003 cửa hàng theo hành vi đặt hàng như thế nào để phục vụ tối ưu?", "hypothesis": "Tồn tại 4 nhóm rõ rệt từ Trọng điểm đến Nhỏ lẻ cần tần suất chăm sóc khác nhau.", "method": "K-Means + GMM đa phương pháp, kiểm định độ ổn định Bootstrap (ARI, Jaccard).", "tables": "outlet_week_panel" },
+    { "id": "Q3", "category": "Kiểm chứng giả thuyết", "question": "7 nhận định quản trị tại buổi họp khởi động đúng hay sai theo bằng chứng dữ liệu?", "hypothesis": "Phần lớn nhận định cảm tính bị nhiễu bởi thiên lệch chọn mẫu hoặc đứt hàng nội bộ.", "method": "Tổng hợp kiểm định thống kê & phân loại 3 mức (Ủng hộ / Bác bỏ / Chưa đủ dữ liệu).", "tables": "Tất cả 9 bảng sạch" },
+    { "id": "Q4", "category": "Vận hành tuyến", "question": "Tỷ lệ hoàn thành kế hoạch viếng thăm hiện tại là bao nhiêu và nguyên nhân hụt thăm do đâu?", "hypothesis": "Hụt thăm do quá tải số cửa hàng phụ trách trên mỗi NVBH chứ không chỉ do km đi lại.", "method": "Weighted Ratio (tổng thực tế / tổng kế hoạch), tương quan Pearson/Spearman & Welch t-test.", "tables": "visits, sales_reps, outlets" },
+    { "id": "Q5", "category": "Nhân quả chương trình", "question": "Hiệu quả ròng thực sự của TP02 (Trưng bày 2025) và TP01 (Tích lũy H2/2024) là bao nhiêu?", "hypothesis": "TP02 chỉ hiệu quả ở Thành thị nơi có giám sát ảnh; TP01 có hiệu ứng kéo cầu sang Q1/2025.", "method": "PSM (|SMD| < 0,1) + DiD + Event Study + Placebo 01/07/2024 + Độ nhạy biên gộp 15–30%.", "tables": "outlet_week_panel, program_enrollments, visits" },
+    { "id": "Q6", "category": "Tối ưu tần suất", "question": "Bỏ qua 1 lần viếng thăm có được đặt bù gấp đôi tuần sau không? Tái phân bổ tuyến 86 NVBH mang lại bao nhiêu?", "hypothesis": "Cửa hàng không đặt bù gấp đôi; dịch chuyển lượt thăm trong 86 NVBH tạo tăng trưởng dương.", "method": "Đường cong doanh số theo khoảng cách tuần (Fixed Effects) + Mô phỏng tái phân bổ 86 NVBH.", "tables": "outlet_week_panel, visits" },
+    { "id": "Q7", "category": "Tồn kho & Đứt hàng", "question": "Sụt giảm sữa chua tại NPP07 (Tiền Giang) năm 2025 do mất khách sang đối thủ hay do đứt hàng kho NPP?", "hypothesis": "Đứt hàng kho lạnh NPP07 tăng đột biến là nguyên nhân chính giải thích phần lớn suy giảm.", "method": "Hồi quy OLS chuỗi tháng tỷ lệ hết hàng vs doanh số sữa chua; đối chiếu ngành hàng khác.", "tables": "distributor_stock_daily, order_lines, products" },
+    { "id": "Q8", "category": "Chiến lược đầu tư", "question": "Nên ưu tiên đầu tư ngân sách vào nhân sự, chương trình hay hạ tầng NPP nào trong 12 tháng tới?", "hypothesis": "Ưu tiên xử lý đứt hàng NPP07, cắt lỗ TP02 Nông thôn và tái cân bằng tuyến trước khi tuyển mới.", "method": "Mô phỏng What-if 3 kịch bản (Thận trọng/Cơ sở/Khả quan) + Kim tự tháp Minto 5 ưu tiên.", "tables": "Tổng hợp dữ liệu & mô hình" }
+  ],
+  "metrics": [
+    { "id": "KPI-01", "name": "Doanh thu thuần (Net Sales)", "formula": "SUM(qty * unit_price_clean * (1 - discount_pct/100)) (gồm cả qty < 0)", "unit": "VNĐ", "zero_rule": "Không chia", "questions": "Q1, Q5, Q7, Q8" },
+    { "id": "KPI-02", "name": "Tỷ lệ hàng trả lại (Return Rate)", "formula": "SUM(ABS(net_sales WHERE qty < 0)) / SUM(gross_sales WHERE qty > 0) * 100", "unit": "%", "zero_rule": "Mẫu = 0 -> N/A", "questions": "Q1, Q3" },
+    { "id": "KPI-03", "name": "Giá trị đơn bình quân (AOV)", "formula": "SUM(net_sales WHERE qty > 0) / COUNT(DISTINCT order_id WHERE qty > 0)", "unit": "VNĐ/đơn", "zero_rule": "Mẫu = 0 -> N/A", "questions": "Q1, Q2" },
+    { "id": "KPI-04", "name": "Số cửa hàng hoạt động (Active Outlets)", "formula": "COUNT(DISTINCT canonical_outlet_id WHERE qty > 0)", "unit": "Cửa hàng", "zero_rule": "Không chia", "questions": "Q1, Q2, Q3" },
+    { "id": "KPI-05", "name": "Tỷ lệ viếng thăm đạt kế hoạch", "formula": "SUM(actual_visits) / SUM(expected_visits) * 100 (Weighted Ratio — cấm trung bình %)", "unit": "%", "zero_rule": "Mẫu = 0 -> N/A", "questions": "Q3, Q4, Q6" },
+    { "id": "KPI-06", "name": "Tải tuyến nhân viên (Route Load)", "formula": "Số CH phụ trách / NVBH & AVG(route_km_per_day)", "unit": "CH/NV · km/ngày", "zero_rule": "Mẫu = 0 -> N/A", "questions": "Q4, Q6" },
+    { "id": "KPI-07", "name": "Tỷ lệ ngày hết hàng kho NPP", "formula": "SUM(stockout_flag) / COUNT(valid_sku_days) * 100", "unit": "%", "zero_rule": "Mẫu = 0 -> N/A", "questions": "Q7, Q8" },
+    { "id": "KPI-08", "name": "Hiệu quả ròng chương trình (ATT DiD)", "formula": "PSM (|SMD| < 0,1) + DiD (KTC 95% Bootstrap, Placebo p > 0,05)", "unit": "VNĐ/CH/tháng", "zero_rule": "Theo KTC 95%", "questions": "Q3, Q5, Q8" },
+    { "id": "KPI-09", "name": "Biên lợi nhuận hòa vốn (m*)", "formula": "300.000 / ATT_TP02 (nếu ATT <= 0 trả 'Không có điểm hòa vốn')", "unit": "%", "zero_rule": "ATT <= 0 -> Âm ròng", "questions": "Q5, Q8" },
+    { "id": "KPI-10", "name": "Doanh số mất do thiếu thăm / hết hàng", "formula": "Ước lượng cận dưới từ đường cong thăm & hồi quy hết hàng kèm KTC 95%", "unit": "VNĐ/năm", "zero_rule": "Kèm KTC 95%", "questions": "Q6, Q7, Q8" }
+  ],
+  "critique_log": [
+    {
+      "id": "C1",
+      "gap": "So sánh trực tiếp nhóm tham gia và không tham gia TP02 dễ bị thiên lệch chọn mẫu do cửa hàng lớn được chọn trước.",
+      "raised_by": "AI Phản biện (Claude / Gemini)",
+      "affects": ["Q5", "KPI-08"],
+      "decision": "Sửa",
+      "rationale": "Bổ sung bắt buộc tầng ghép cặp PSM đạt max |SMD| < 0,1 và kiểm định giả Placebo ngày 01/07/2024.",
+      "fixed_in": "Bước 4 — Mô hình & Kiểm định"
+    },
+    {
+      "id": "C2",
+      "gap": "Dữ liệu nội bộ không có giá vốn từng SKU để tính biên lợi nhuận gộp kênh GT chính xác.",
+      "raised_by": "Đội phân tích tự phản biện",
+      "affects": ["Q5", "Q8", "KPI-09"],
+      "decision": "Sửa một phần",
+      "rationale": "Không tự bịa giá vốn; thay bằng bảng độ nhạy biên gộp 15% / 20% / 25% / 26% / 30% và biên hòa vốn m*.",
+      "fixed_in": "Bước 4 & Bước 7"
+    },
+    {
+      "id": "C3",
+      "gap": "Nếu lấy trung bình cộng cột % đạt viếng thăm của từng NVBH sẽ sai lệch so với tỷ lệ tổng hợp toàn vùng.",
+      "raised_by": "AI Phản biện (Kiểm toán công thức)",
+      "affects": ["Q4", "KPI-05"],
+      "decision": "Sửa",
+      "rationale": "Khóa cứng công thức Weighted Ratio = SUM(actual_visits) / SUM(expected_visits) trên toàn bộ hệ thống.",
+      "fixed_in": "Bước 3 & Bước 6"
+    },
+    {
+      "id": "C4",
+      "gap": "Không có dữ liệu thị phần đối thủ tại Tiền Giang nên không thể loại trừ 100% yếu tố cạnh tranh ở NPP07.",
+      "raised_by": "AI Phản biện (Kiểm tra logic)",
+      "affects": ["Q3", "Q7"],
+      "decision": "Giữ nguyên",
+      "rationale": "Chứng minh đứt hàng kho giải thích R² = 80,9% biến động và ghi rõ giới hạn thiếu dữ liệu thị phần đối thủ.",
+      "fixed_in": "Bước 5 — Phân tích & Chẩn đoán"
+    },
+    {
+      "id": "C5",
+      "gap": "Cửa hàng trùng mã liên NPP có thể thay đổi tùy bán kính GPS (50m / 100m / 200m).",
+      "raised_by": "Kỹ sư Dữ liệu",
+      "affects": ["Q1", "Q3", "KPI-04"],
+      "decision": "Sửa",
+      "rationale": "Chạy kiểm tra độ nhạy đủ 3 bán kính 50m / 100m / 200m kết hợp độ tương đồng tên & địa chỉ.",
+      "fixed_in": "Bước 3 — Kiểm toán & Làm sạch"
+    }
+  ]
+}
